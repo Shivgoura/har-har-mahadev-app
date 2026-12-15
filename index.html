@@ -1,1 +1,88 @@
-# Bhakti-status-
+
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Har Har Mahadev</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;
+ text-align:center;
+ font-family:Arial,sans-serif;
+ color:white;
+ background:linear-gradient(160deg,#090d25,#25104b,#681c32);
+ min-height:100vh;
+ padding:25px 15px;
+}
+h1{color:#ffd36b;font-size:30px}
+.om{font-size:75px;margin:15px}
+.card{
+ background:#ffffff15;
+ border:1px solid #ffffff35;
+ border-radius:20px;
+ padding:20px;
+ margin:18px auto;
+ max-width:420px;
+}
+button{
+ background:#ffb52e;
+ border:0;
+ padding:13px 25px;
+ border-radius:30px;
+ font-size:17px;
+ font-weight:bold;
+ margin:8px;
+ color:#301344;
+}
+.counter{font-size:35px;color:#ffd36b}
+</style>
+</head>
+<body>
+
+<div class="om">🔱</div>
+<h1>हर हर महादेव</h1>
+<p>ॐ नमः शिवाय 🙏</p>
+
+<div class="card">
+<h2>महादेव नाम जाप</h2>
+<div class="counter" id="count">0</div>
+<button onclick="addCount()">ॐ नमः शिवाय</button>
+<button onclick="resetCount()">Reset</button>
+</div>
+
+<div class="card">
+<h2>📿 108 मंत्र जाप</h2>
+<p>मन लगाकर महादेव का स्मरण करें।</p>
+<div class="counter" id="jaap">0 / 108</div>
+<button onclick="jaapCount()">मंत्र जाप करें</button>
+</div>
+
+<div class="card">
+<h2>🙏 आज का संदेश</h2>
+<p>जिसके सिर पर महादेव का हाथ है, उसका कोई क्या बिगाड़ सकता है।</p>
+<p>हर हर महादेव ❤️</p>
+</div>
+
+<script>
+let count=0;
+let jaap=0;
+
+function addCount(){
+ count++;
+ document.getElementById("count").innerText=count;
+}
+function resetCount(){
+ count=0;
+ document.getElementById("count").innerText=count;
+}
+function jaapCount(){
+ if(jaap<108) jaap++;
+ document.getElementById("jaap").innerText=jaap+" / 108";
+}
+</script>
+
+</body>
+</html>
+
